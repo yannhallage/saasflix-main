@@ -1,0 +1,73 @@
+############################
+# Dépendances & outils web #
+############################
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+######################
+# Builds & artefacts #
+######################
+
+dist/
+build/
+.cache/
+.tmp/
+tmp/
+temp/
+.temp/
+coverage/
+
+###################
+# Fichiers secrets #
+###################
+
+.env
+.env.*
+!.env.example
+
+########################
+# Logs & fichiers divers
+########################
+
+logs/
+*.log
+*.log.*
+
+####################
+# OS / Explorateurs #
+####################
+
+# macOS
+.DS_Store
+.DS_Store?
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+
+#########################
+# IDE / éditeurs de code
+#########################
+
+.vscode/
+.idea/
+*.iml
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+########################
+# PHP / caches divers  #
+########################
+
+vendor/
+.sass-cache/
+
